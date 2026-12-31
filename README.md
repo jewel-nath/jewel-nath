@@ -19,16 +19,16 @@
 <tr>
 <td width="50%" valign="top" align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbibot-dark.svg"><img src="assets/card-orbibot-light.svg" width="100%" alt="OrbiBot V1, built 2025 to 2026 at Orbitax, in my free time: a mecanum robot I welded, wired and programmed. It mapped rooms with LiDAR, drove itself with Nav2 and took commands from an AI agent. 58 agent tools. ROS 2, STM32."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbibot-dark.svg"><img src="assets/card-orbibot-light.svg" width="100%" alt="OrbiBot, built 2025 to 2026 at Orbitax, in my free time: a mecanum robot I welded, wired and programmed. It mapped rooms with LiDAR, drove itself with Nav2 and took commands from an AI agent. 58 agent tools. ROS 2, STM32."></picture>
 
-<sub><b>OrbiBot V1</b> &nbsp; [![Code](https://img.shields.io/badge/Code-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/jewel-nath/orbibot-v1) [![Video](https://img.shields.io/badge/Video-1E293B?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/shorts/yCSsCJm5qBw) [![Report](https://img.shields.io/badge/Report-1E293B?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.23752389)</sub>
+<sub><b>OrbiBot</b> &nbsp; [![Code](https://img.shields.io/badge/Code-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/jewel-nath/orbibot) [![Video](https://img.shields.io/badge/Video-1E293B?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/shorts/yCSsCJm5qBw) [![Report](https://img.shields.io/badge/Report-1E293B?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.23752389)</sub>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-team-os-dark.svg"><img src="assets/card-team-os-light.svg" width="100%" alt="AI powered Team OS, live since 2026, RoboAI: one app where a small team runs its projects, tasks, people, time and expenses, and asks AI to do the work, with a person’s approval for anything risky. 158 MCP tools. Next.js, Supabase."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-team-os-dark.svg"><img src="assets/card-team-os-light.svg" width="100%" alt="AI powered Team OS, built 2026, RoboAI: a small team’s tasks, people and money in one app. Write what happened in Bangla or English; AI drafts the entries, and nothing is saved until you tap Apply. 201 MCP tools. Next.js, Supabase."></picture>
 
-<sub><b>AI powered Team OS</b> &nbsp; [![Live site](https://img.shields.io/badge/Live%20site-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://teamos.site)</sub>
+<sub><b>AI powered Team OS</b> &nbsp; [![Details](https://img.shields.io/badge/Details-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://jewelnath.dev/#team-os)</sub>
 
 </td>
 </tr>
@@ -42,9 +42,9 @@
 </td>
 <td width="50%" valign="top" align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roboai-shop-dark.svg"><img src="assets/card-roboai-shop-light.svg" width="100%" alt="RoboAI Shop, live since 2026, RoboAI: describe the robot you want to build, and AI lists the parts from the shop’s stock; the server, not the AI, adds up the price. Next.js, Gemini, MCP."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roboai-shop-dark.svg"><img src="assets/card-roboai-shop-light.svg" width="100%" alt="RoboAI Shop, built 2026, RoboAI: describe the robot you want to build, and AI lists the parts from the shop’s stock; the server, not the AI, adds up the price. Next.js, Gemini, MCP."></picture>
 
-<sub><b>RoboAI Shop</b> &nbsp; [![Live site](https://img.shields.io/badge/Live%20site-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://shop.roboai.one)</sub>
+<sub><b>RoboAI Shop</b></sub>
 
 </td>
 </tr>
@@ -54,8 +54,12 @@
 
 <table>
 <tr>
-<td width="26%" valign="top"><b><a href="https://github.com/jewel-nath/agentic-robotics">agentic-robotics</a></b><br><sub>WRITTEN 2026</sub></td>
-<td valign="top">29 skills that teach AI coding assistants to work on robots: ROS 2, Nav2, MoveIt 2, simulation and embedded code. Some material is adapted from two Apache 2.0 projects, credited in the repo</td>
+<td width="26%" valign="top"><b><a href="https://github.com/jewel-nath/robotics-wiki">Robotics Wiki</a></b><br><sub>LIVE 2026 · OPEN SOURCE</sub></td>
+<td valign="top">An open wiki for building robots with AI: 120+ robots, 800+ parts, 40+ guides and 40 skills for AI agents, with sources on every page · <a href="https://robotics-wiki.jewelnath.dev">Website</a></td>
+</tr>
+<tr>
+<td width="26%" valign="top"><b><a href="https://github.com/jewel-nath/full-stack-robotics">Full Stack Robotics</a></b><br><sub>LIVE 2026 · 84 OF 147 LESSONS</sub></td>
+<td valign="top">A free robotics course in Bangla and English, in pictures you can move. The lessons so far cover electronics, mechanics, mathematics, sensors and circuit boards · <a href="https://robotics.jewelnath.dev/?en">Website</a></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b><a href="https://github.com/jewel-nath/conveysort-arm">ConveySort-Arm</a></b><br><sub>BUILT AND RUN 2024 · ROBOAI</sub></td>
@@ -136,7 +140,7 @@ Technical reports on my robots, each with a DOI:
 <tr><td><b>Embedded&nbsp;&amp;&nbsp;hardware</b></td><td>STM32 firmware, PID control, ESP32, Arduino, Raspberry Pi, KiCad, FreeCAD (Python-scripted), 3D printing</td></tr>
 </table>
 
-<p align="center"><sub>I post OrbiBot's build log on
+<p align="center"><sub>I post my robots' build logs on
 <a href="https://www.youtube.com/@jewelnathdev">YouTube</a>,
 <a href="https://www.linkedin.com/in/jewelnath/">LinkedIn</a> and
 <a href="https://x.com/jewelnathdev">X</a>, one step of the build at a time.</sub></p>
