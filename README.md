@@ -28,7 +28,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-team-os-dark.svg"><img src="assets/card-team-os-light.svg" width="100%" alt="AI powered Team OS, built 2026, RoboAI: a small team’s tasks, people and money in one app. Write what happened in Bangla or English; AI drafts the entries, and nothing is saved until you tap Apply. 201 MCP tools. Next.js, Supabase."></picture>
 
-<sub><b>AI powered Team OS</b> &nbsp; [![Details](https://img.shields.io/badge/Details-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://jewelnath.dev/#team-os)</sub>
+<sub><b>AI powered Team OS</b> &nbsp; [![Website](https://img.shields.io/badge/Website-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://teamos.site) [![Details](https://img.shields.io/badge/Details-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://jewelnath.dev/#team-os)</sub>
 
 </td>
 </tr>
@@ -44,7 +44,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roboai-shop-dark.svg"><img src="assets/card-roboai-shop-light.svg" width="100%" alt="RoboAI Shop, built 2026, RoboAI: describe the robot you want to build, and AI lists the parts from the shop’s stock; the server, not the AI, adds up the price. Next.js, Gemini, MCP."></picture>
 
-<sub><b>RoboAI Shop</b></sub>
+<sub><b>RoboAI Shop</b> &nbsp; [![Website](https://img.shields.io/badge/Website-1E293B?style=flat-square&logo=googlechrome&logoColor=white)](https://shop.roboai.one)</sub>
 
 </td>
 </tr>
